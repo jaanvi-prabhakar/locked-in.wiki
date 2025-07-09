@@ -13,7 +13,6 @@ LockedIn is a gamified productivity web app designed to help users:
 - Priority tags (High, Medium, Low, None)
 - Sort by deadline, title, creation date
 
----
 
 Built with:
 - React + CSS (Frontend)
