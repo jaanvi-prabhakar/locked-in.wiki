@@ -7,6 +7,17 @@
 
 ## Improvements in Progress
 
-- UX polish on priority selector
-- Better error handling
-- Component-level tests
+- [ ] UX polish on priority selector
+- [ ] Better error handling
+- [ ] Component-level tests
+- [ ] Long description layout fix
+- [ ] Confirmation prompt before delete
+- [ ] Error handling in backend APIs
+- [ ] Edit logs (track field changes)
+
+
+## Planned
+- [ ] Friends & shared XP
+- [ ] Notes and screenshots on goal cards
+- [ ] Editable titles (needs UX review)
+- [ ] Login and user profiles
