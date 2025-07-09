@@ -7,8 +7,8 @@
 - [ ] Dashboard page: Graphs and stats
 
 ## Visuals & UX
-- [X] Use icons instead of emojis
-- [ ] Tag-style priority labels
+- [ ] Use icons instead of emojis
+- [X] Tag-style priority labels
 - [ ] Light/Dark Mode Toggle
 - [ ] Notification on goal added
 
