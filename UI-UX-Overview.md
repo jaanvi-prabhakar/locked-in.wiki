@@ -1,5 +1,3 @@
-# UI/UX Overview
-
 ## Visual Design
 
 - Cards are visually separated with subtle shadows
