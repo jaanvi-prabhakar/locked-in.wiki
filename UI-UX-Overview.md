@@ -4,7 +4,7 @@
 
 - Cards are visually separated with subtle shadows
 - Priority badges use pastel colors to avoid harshness
-- Completed goals have ✅ tag
+- Completed goals have tags
 
 ## Interaction Patterns
 
