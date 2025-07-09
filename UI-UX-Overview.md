@@ -1,7 +1,7 @@
 ## Visual Design
 
 - Cards are visually separated with subtle shadows
-- Priority badges use pastel colors to avoid harshness
+- Priority badges use light colors to avoid harshness
 - Completed goals have tags
 
 ## Interaction Patterns
