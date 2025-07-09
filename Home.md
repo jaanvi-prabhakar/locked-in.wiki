@@ -5,11 +5,11 @@
 
 ## 📚 Wiki Contents
 
-- [Introduction](./Introduction.md)
-- [System Architecture](./System-Architecture.md)
-- [API Documentation](./API-Documentation.md)
-- [Design Decisions & Tradeoffs](./Design-Decisions.md)
-- [UI/UX Overview](./UI-UX-Overview.md)
-- [Public Availability Plan](./Public-Access.md)
-- [Enhancements & Next Steps](./Enhancements.md)
-- [Known Limitations & Improvements](./Improvements.md)
+- [Introduction](./Introduction)
+- [System Architecture](./System-Architecture)
+- [API Documentation](./API-Documentation)
+- [Design Decisions & Tradeoffs](./Design-Decisions)
+- [UI/UX Overview](./UI-UX-Overview)
+- [Public Availability Plan](./Public-Access)
+- [Enhancements & Next Steps](./Enhancements)
+- [Known Limitations & Improvements](./Improvements)
