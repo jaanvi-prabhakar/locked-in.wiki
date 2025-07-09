@@ -15,3 +15,7 @@
 ## Domain
 
 - Planned `.lockedin.dev` using GitHub Pages + reverse proxy or Render subdomain
+
+## Public Availability
+- App should be exposed via a hosted backend
+- Add login support for public users
