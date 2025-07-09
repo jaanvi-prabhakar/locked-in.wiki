@@ -25,15 +25,3 @@
   "priority": "high"
 }
 ```
-
-
-## Design Decisions and TradeOffs
-Area | Decision | Tradeoff
--- | -- | --
-Backend | Used Spring WebFlux | Async benefits, but harder debugging
-DB | MongoDB over SQL | Flexible schema, less rigid constraints
-Priority | Default: none | Easier for users, but adds UI fallback logic
-Sorting | Client-side | Faster dev, but heavier client work
-Gamification | Planned for next version | Prioritizing stability for v1
-
-</body></html>
