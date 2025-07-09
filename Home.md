@@ -1,76 +1,15 @@
-# Locked In: A Gamified Productivity Tool
+# Welcome to the LockedIn Wiki
 
-Welcome to the official documentation for **Locked In**: a simple, powerful, and gamified goal-tracking application.
+**LockedIn** is a gamified productivity tool that helps users track their goals, prioritize tasks, and build daily momentum. Inspired by the idea of staying “locked in” on meaningful goals, it encourages users to focus through an intuitive UI and subtle gamification.
 
-## Introduction
 
-**Locked In** is a gamified productivity tool that helps users stay focused by visually tracking goals with due dates and priorities. Inspired by minimalist design and interactive engagement, it aims to create a "flow state" experience for personal and professional productivity.
+## 📚 Wiki Contents
 
-### Key Features
-- Add and manage goals
-- Assign due dates and priorities
-- Mark goals complete or undo completion
-- Sort and filter goals
-- Priority tag visualization
-- (Planned) Gamification with streaks and badges
-
-## System Architecture
-
-### Overview
-
-## Developer Setup
-Prerequisites
-Java 17+
-Node.js 18+
-MongoDB URI (local or Atlas)
-
-Run Locally
-
-```
-# Backend
-cd backend/
-./mvnw spring-boot:run
-
-# Frontend
-cd frontend/
-npm install
-npm start
-```
-
-Environment File Example
-```
-REACT_APP_API_URL=http://localhost:8080
-```
-
-## Contribution Guide
-### How to Contribute
-* Fork the repo
-* Create a new branch
-* Commit and push
-* Open a pull request
-
-### Coding Standards
-* Follow consistent naming
-* Write clean, commented code
-* Use environment variables (no hardcoded URLs)
-
-## Folder Structure (Simplified)
-```
-frontend/
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── App.js
-│   └── index.js
-backend/
-├── src/
-│   ├── controller/
-│   ├── model/
-│   ├── repository/
-│   └── LockedInApplication.java
-```
-
-## Contact
-Built by [@jaanvi-prabhakar](https://github.com/jaanviprabhakar)
-Feel free to open issues, feature requests, or PRs!
+- [Introduction](./Introduction.md)
+- [System Architecture](./System-Architecture.md)
+- [API Documentation](./API-Documentation.md)
+- [Design Decisions & Tradeoffs](./Design-Decisions.md)
+- [UI/UX Overview](./UI-UX-Overview.md)
+- [Public Availability Plan](./Public-Access.md)
+- [Enhancements & Next Steps](./Enhancements.md)
+- [Known Limitations & Improvements](./Improvements.md)
