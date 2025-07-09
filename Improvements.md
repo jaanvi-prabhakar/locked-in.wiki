@@ -14,6 +14,7 @@
 - [ ] Confirmation prompt before delete
 - [ ] Error handling in backend APIs
 - [ ] Edit logs (track field changes)
+- [ ] Hosting and making public
 
 
 ## Planned
