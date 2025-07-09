@@ -1,5 +1,3 @@
-# Enhancements & Next Steps
-
 ## Upcoming Features
 
 - Gamified streak system
