@@ -3,7 +3,7 @@
 **LockedIn** is a gamified productivity tool that helps users track their goals, prioritize tasks, and build daily momentum. Inspired by the idea of staying “locked in” on meaningful goals, it encourages users to focus through an intuitive UI and subtle gamification.
 
 
-## 📚 Wiki Contents
+## Wiki Contents
 
 - [Introduction](./Introduction)
 - [System Architecture](./System-Architecture)
