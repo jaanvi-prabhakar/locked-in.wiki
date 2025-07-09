@@ -1,5 +1,3 @@
-# Public Availability
-
 ## Current Status
 
 - Frontend runs on `localhost:3000`
