@@ -18,3 +18,59 @@ Welcome to the official documentation for **Locked In**: a simple, powerful, and
 
 ### Overview
 
+## Developer Setup
+Prerequisites
+Java 17+
+Node.js 18+
+MongoDB URI (local or Atlas)
+
+Run Locally
+
+```
+# Backend
+cd backend/
+./mvnw spring-boot:run
+
+# Frontend
+cd frontend/
+npm install
+npm start
+```
+
+Environment File Example
+```
+REACT_APP_API_URL=http://localhost:8080
+```
+
+## Contribution Guide
+### How to Contribute
+* Fork the repo
+* Create a new branch
+* Commit and push
+* Open a pull request
+
+### Coding Standards
+* Follow consistent naming
+* Write clean, commented code
+* Use environment variables (no hardcoded URLs)
+
+## Folder Structure (Simplified)
+```
+frontend/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.js
+│   └── index.js
+backend/
+├── src/
+│   ├── controller/
+│   ├── model/
+│   ├── repository/
+│   └── LockedInApplication.java
+```
+
+## Contact
+Built by [@jaanvi-prabhakar](https://github.com/jaanviprabhakar)
+Feel free to open issues, feature requests, or PRs!
