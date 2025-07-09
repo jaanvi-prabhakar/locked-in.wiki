@@ -10,7 +10,7 @@
 | Frontend   | Vercel / Netlify |
 | Backend    | AWS / Render / Railway / Fly.io |
 | Database   | MongoDB Atlas |
-| Auth       | Clerk / Firebase (optional) |
+| Auth       | Firebase / Clerk |
 
 ## Domain
 
