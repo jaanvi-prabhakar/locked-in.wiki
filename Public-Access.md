@@ -8,7 +8,7 @@
 | Layer      | Platform     |
 |------------|--------------|
 | Frontend   | Vercel / Netlify |
-| Backend    | Render / Railway / Fly.io |
+| Backend    | AWS / Render / Railway / Fly.io |
 | Database   | MongoDB Atlas |
 | Auth       | Clerk / Firebase (optional) |
 
