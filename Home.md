@@ -8,7 +8,7 @@
 - [Introduction](./Introduction)
 - [System Architecture](./System-Architecture)
 - [API Documentation](./API-Documentation)
-- [Design Decisions & Tradeoffs](./Design-Decisions)
+- [Design Decisions & Tradeoffs](./Design-Decisions-&-Tradeoffs)
 - [UI/UX Overview](./UI-UX-Overview)
 - [Public Availability Plan](./Public-Access)
 - [Enhancements & Next Steps](./Enhancements)
